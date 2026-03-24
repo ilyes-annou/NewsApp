@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="top_headlines">A la une</string>
+    <string name="article_detail">Détails de l\'article</string>
+    <string name="back">Retour</string>
+    <string name="retry">Réessayer</string>
+    <string name="read_full_article">Lire l\'article</string>
+    <string name="by_author">De %1$s</string>
+    <string name="no_articles">Aucun article disponible</string>
+</resources>
